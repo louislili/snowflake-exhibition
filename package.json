@@ -1,0 +1,12 @@
+{
+  "name": "snowflake-exhibition",
+  "private": true,
+  "description": "今夜的雪花展览 —— 北京雪夜的 3D 雪花标本馆（three.js 单文件网页）",
+  "type": "module",
+  "scripts": {
+    "build": "node 3d/build.mjs"
+  },
+  "dependencies": {
+    "three": "0.160.0"
+  }
+}
